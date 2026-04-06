@@ -1,0 +1,4 @@
+"AadClientId": "a9ee159d-6d32-4ec1-8355-2cd224cd75427",
+"AadSecret": "plQN8Q~b2xs~ayOYfLdALA3~mboGkOgC-xkZS1aCQ",
+"AadTenantDomain": "contoso.onmicrosoft.com",
+"AadTenantId": "26c9b1e2-a33a-4ef4-8525-89fcc994e68f",
